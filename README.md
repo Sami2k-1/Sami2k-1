@@ -38,7 +38,7 @@ I am passionate about building scalable data solutions, automating workflows, an
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-**Also:** scikit-learn, Excel, VS Code, statistical modeling, data visualization, and OpenAI API.
+**Also:** scikit-learn, SciPy, Polars, Matplotlib/Seaborn, ggplot2/tidyverse.
 
 ## Education
 
@@ -52,4 +52,4 @@ I am passionate about building scalable data solutions, automating workflows, an
 
 ## Connect
 
-[Email](mailto:gebeyehusami7@gmail.com) | [GitHub](https://github.com/Sami2k-1)
+[Email](mailto:gebeyehusami7@gmail.com) | [GitHub](https://github.com/Sami2k-1) | [linkedIn](https://www.linkedin.com/in/sami-gebeyehu-276903257/)
