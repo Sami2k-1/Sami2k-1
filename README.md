@@ -2,7 +2,7 @@
 
 **Data Engineering & Artificial Intelligence | M.S. Business Analytics, Georgetown University (May 2027) | B.S. Data Science, George Washington University**
 
-I am passionate about building scalable data solutions, automating workflows, and leveraging artificial intelligence to solve complex business problems. My experience spans data engineering, healthcare analytics, and data integration, with a focus on bridging technical innovation and business strategy.
+I am passionate about building scalable data solutions, automating workflows, and leveraging artificial intelligence to solve complex business problems. My experience spans Data engineering, , Analytics and AI, with a focus on bridging technical innovation and business strategy.
 
 ### Areas of Interest
 
@@ -16,9 +16,8 @@ I am passionate about building scalable data solutions, automating workflows, an
 
 | Project | What it does | Tech |
 |---------|-------------|------|
-| Healthcare RAG Assistant (In Development) | AI-powered healthcare document retrieval and question-answering system | Python, LangChain, OpenAI API |
-| Mental Health Trend Analysis | Analyzes mental health patterns and risk factors using social media and survey data | Python, Pandas, Machine Learning |
-| Air Travel Forecasting | Explores historical air travel trends using time-series analysis and forecasting techniques | Python, Pandas, Time Series |
+| [Mental Health Trend Analysis](https://github.com/Sami2k-st/VSCode-Project/blob/main/code/Data_Science_Capstone.ipynb) | Analyzes mental health patterns and risk factors using social media and survey data | Python, Pandas, Machine Learning |
+| [LinkedIn User Predictor](https://github.com/Sami2k-1/linkedin-user-predictor) · [Live Demo](https://linkedin-user-predictor-ehkndheapbcgaqofafmkeq.streamlit.app/) | Deployed machine learning application predicting LinkedIn usage through demographic analysis. Collaborative Georgetown MSBA project. | Python, Streamlit, scikit-learn, Logistic Regression |
 | Bike Rental Analytics | Interactive visual analysis of bike rental patterns and demand | Tableau, Data Visualization |
 
 ## Experience
