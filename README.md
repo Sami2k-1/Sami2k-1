@@ -2,15 +2,13 @@
 
 **M.S. Business Analytics, Georgetown University (May 2027) | B.S. Data Science, George Washington University**
 
-I am passionate about building scalable data solutions, automating workflows, and leveraging artificial intelligence to solve complex business problems. My experience spans Data engineering, , Analytics and AI, with a focus on bridging technical innovation and business strategy.
+I am passionate about building scalable data solutions, automating workflows, and leveraging artificial intelligence to solve complex business problems. My experience spans from Data engineering, , Analytics and, AI with a focus on bridging technical innovation and business strategy.
 
 ### Areas of Interest
 
-- Data engineering, ETL pipelines, and workflow automation
-- Generative AI, large language models, and agentic AI systems
-- Cloud computing and data infrastructure
-- Machine learning and predictive analytics
-- Business intelligence and analytics consulting
+- ETL/ELT data pipelines, and cloud infrastructure
+- Generative AI, large language models, and intelligent agents
+- Predictive modeling, statistical analysis, and data visualization
 
 ### Featured Projects
 
