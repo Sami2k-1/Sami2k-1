@@ -16,7 +16,7 @@ I am passionate about building scalable data solutions, automating workflows, an
 |---------|-------------|------|
 | [Mental Health Trend Analysis](https://github.com/Sami2k-st/VSCode-Project/blob/main/code/Data_Science_Capstone.ipynb) | Analyzes mental health patterns and risk factors using social media and survey data | Python, Pandas, Machine Learning |
 | [LinkedIn User Predictor](https://github.com/Sami2k-1/linkedin-user-predictor) · [Live Demo](https://linkedin-user-predictor-ehkndheapbcgaqofafmkeq.streamlit.app/) | Deployed machine learning application predicting LinkedIn usage through demographic analysis. | Python, Streamlit, scikit-learn, Logistic Regression |
-| Bike Rental Analytics | Interactive visual analysis of bike rental patterns and demand | Tableau, Data Visualization |
+| [Employee Attrition Prediction](https://github.com/Sami2k-1/employee-attrition-prediction) | Predicts employee turnover and identifies key risk factors to support data-driven retention strategies. | Python, Pandas, scikit-learn, Logistic Regression, Decision Trees |
 
 ## Experience
 
