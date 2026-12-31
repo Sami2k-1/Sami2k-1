@@ -1,6 +1,6 @@
 # Sami Gebeyehu
 
-** M.S. Business Analytics, Georgetown University (May 2027) | B.S. Data Science, George Washington University**
+M.S. Business Analytics, Georgetown University (May 2027) | B.S. Data Science, George Washington University
 
 I am passionate about building scalable data solutions, automating workflows, and leveraging artificial intelligence to solve complex business problems. My experience spans Data engineering, , Analytics and AI, with a focus on bridging technical innovation and business strategy.
 
